@@ -54,20 +54,10 @@ Basic attacks performed:
 - Sample alerts and JSON logs
 
 
-## Key Learnings
+## Limitations
+- The internet login attempt shown was against the Wazuh server, not Cowrie.
+- Cowrie emulates a system, so a careful attacker may detect it.
 
-- Hands-on Wazuh installation (agent + manager + dashboard)
-- AWS EC2 networking, storage, and instance management
-- Log forwarding and honeypot simulation
-- Realistic SIEM setup and attack emulation basics
-
-
-
-
-## Status
-
-✔️ Completed as a learning simulation project  
-✔️ System teardown completed (AWS instance stopped)
 
 
 ##  Credits
